@@ -8,6 +8,7 @@ parameters:
         - tests/
     excludePaths:
         - tests/fixtures/*
+        - tests/*template.php
     bootstrapFiles:
         - vendor/squizlabs/php_codesniffer/autoload.php
         - vendor/squizlabs/php_codesniffer/src/Util/Tokens.php
