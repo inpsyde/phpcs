@@ -58,7 +58,6 @@
             <property name="spacing" value="0" />
         </properties>
     </rule>
-    <rule ref="Generic.Functions.CallTimePassByReference" />
     <rule ref="Generic.Functions.FunctionCallArgumentSpacing" />
     <rule ref="Generic.NamingConventions.ConstructorName" />
     <rule ref="Generic.NamingConventions.UpperCaseConstantName" />
@@ -283,7 +282,6 @@
     </rule>
     <rule ref="WordPress.PHP.DontExtract" />
     <rule ref="WordPress.PHP.IniSet" />
-    <rule ref="WordPress.PHP.POSIXFunctions" />
     <rule ref="WordPress.PHP.PregQuoteDelimiter" />
     <rule ref="WordPress.PHP.TypeCasts" />
     <rule ref="WordPress.Security.PluginMenuSlug" />
@@ -311,7 +309,6 @@
     <rule ref="WordPressVIPMinimum.Constants.RestrictedConstants" />
     <rule ref="WordPressVIPMinimum.Files.IncludingNonPHPFile" />
     <rule ref="WordPressVIPMinimum.Functions.CheckReturnValue" />
-    <rule ref="WordPressVIPMinimum.Functions.DynamicCalls" />
     <rule ref="WordPressVIPMinimum.Functions.StripTags" />
     <rule ref="WordPressVIPMinimum.Performance.CacheValueOverride" />
     <rule ref="WordPressVIPMinimum.Performance.TaxonomyMetaInOptions" />
